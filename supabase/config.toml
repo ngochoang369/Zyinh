@@ -1,0 +1,4 @@
+# Gemini edge function
+[functions.gemini-chat]
+verify_jwt = false
+entrypoint = "./functions/gemini-chat/index.ts"
